@@ -1,0 +1,33 @@
+This repository contains files copied from the original ATLAS
+elisa_client_api repository in November 2021 for the purposes of the
+DUNE DAQ project. Consistent with the ATLAS elisa_client_api
+repository's Apache 2.0 license:
+
+* A copy of the original ATLAS elisa_client_api NOTICE is reproduced
+  below and in licenses_and_notices/NOTICE.
+
+* A copy of the ATLAS elisa_client_api Apache 2.0 license is included
+  in licenses_and_notices/LICENSE.Apache2.0; it is to be considered
+  only in terms of satisfying ATLAS elisa_client_api's license terms
+  and not as a licensing of this repository's code as such.
+
+* All modifications to the source files for DUNE DAQ in this
+  repository are marked as such in each file's header.
+
+* The source files were copied by directory from the original ATLAS
+  repo as follows:
+
+  python/doc/ -> doc/
+  python/src/ -> src/elisa_client_api/
+  python/test/ -> test/
+
+//////////////////////////////////////////////////////////////////////
+
+Copyright (C) 2001-2020 CERN for the benefit of the ATLAS collaboration.
+Licensed under the Apache License, version 2.0.
+
+Contributors
+============
+ Raul Murillo Garcia <Raul.Murillo.Garcia@cern.ch>
+ Alina Corso Radu <Alina.Radu@cern.ch>
+ Serguei Kolos <serguei.kolos@cern.ch>
