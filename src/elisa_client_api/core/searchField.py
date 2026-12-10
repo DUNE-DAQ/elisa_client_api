@@ -17,6 +17,12 @@
 # 07/Dec/2012: created.
 #--------------------------------------------------------------------------------------
 
+#                                                                                                                                                      
+# DUNE DAQ modification notice:                                                                                                                        
+# This file has been modified from the original ATLAS elisa_client_api source for the DUNE DAQ project.                                                 $
+# File originally copied November 2021.                                                                         
+#    
+
 from builtins import object
 class SearchField(object):
     """ Class providing functionality to define a search criteria field.
