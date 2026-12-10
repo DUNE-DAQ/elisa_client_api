@@ -18,6 +18,12 @@
 # 08/Jan/2012: add authentication
 #--------------------------------------------------------------------------------------
 
+#                                                                                                                                                      
+# DUNE DAQ modification notice:                                                                                                                        
+# This file has been modified from the original ATLAS elisa_client_api source for the DUNE DAQ project.                                                 $
+# File originally copied November 2021.                                                                         
+#    
+
 from __future__ import absolute_import
 from future import standard_library
 standard_library.install_aliases()

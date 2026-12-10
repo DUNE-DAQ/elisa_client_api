@@ -19,6 +19,12 @@
 # 23/Jan/2013: use UTF8 for the name and value of the message fields.
 #--------------------------------------------------------------------------------------
 
+#                                                                                                                                                      
+# DUNE DAQ modification notice:                                                                                                                        
+# This file has been modified from the original ATLAS elisa_client_api source for the DUNE DAQ project.                                                 $
+# File originally copied November 2021.                                                                         
+#    
+
 from builtins import str
 from past.builtins import basestring
 from builtins import object

@@ -17,6 +17,12 @@
 # 27/Nov/2012: created.
 #--------------------------------------------------------------------------------------
 
+#                                                                                                                                                      
+# DUNE DAQ modification notice:                                                                                                                        
+# This file has been modified from the original ATLAS elisa_client_api source for the DUNE DAQ project.                                                 $
+# File originally copied November 2021.                                                                         
+#    
+
 from __future__ import absolute_import
 from elisa_client_api.messageRead import MessageRead
 from elisa_client_api.core.message import Message

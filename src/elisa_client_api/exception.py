@@ -18,6 +18,12 @@
 # 18/Mar/2013: parse the Rest Server error.
 #--------------------------------------------------------------------------------------
 
+#                                                                                                                                                      
+# DUNE DAQ modification notice:                                                                                                                        
+# This file has been modified from the original ATLAS elisa_client_api source for the DUNE DAQ project.                                                 $
+# File originally copied November 2021.                                                                         
+#    
+
 from builtins import str
 import sys
 

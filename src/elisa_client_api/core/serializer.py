@@ -19,6 +19,12 @@
 # 04/Feb/2013: bug in deserializeMessageTypeOptions()
 #--------------------------------------------------------------------------------------
 
+#                                                                                                                                                      
+# DUNE DAQ modification notice:                                                                                                                        
+# This file has been modified from the original ATLAS elisa_client_api source for the DUNE DAQ project.                                                 $
+# File originally copied November 2021.                                                                         
+#    
+
 from builtins import object
 import xml.etree.ElementTree as ET
 import string
